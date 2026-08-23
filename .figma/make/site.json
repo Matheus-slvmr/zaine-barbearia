@@ -1,0 +1,10 @@
+{
+  "description": "Discover Zaine Barbearia's urban grooming services in Goiânia with an easy-to-navigate landing page that allows users to book appointments via WhatsApp.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
